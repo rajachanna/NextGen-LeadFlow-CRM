@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="NextGen LeadFlow CRM. Explore lead qualification, sales pipelines and follow-up workflows in a premium interactive portfolio demo.">
+<meta name="theme-color" content="#111729">
+<title>NextGen LeadFlow — Make every lead count</title>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="stylesheet" href="./styles.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo"><span class="logo-icon"><b>↗</b></span><div class="logo-copy"><strong>leadflow<span>.</span></strong><small>BY NEXTGEN</small></div></div>
+    <div class="workspace"><span class="workspace-icon">N</span><span><strong>Nexus Studio</strong><small>Fictional workspace</small></span><span class="workspace-down">⌄</span></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav aria-label="Main">
+      <button class="nav active" data-view="overview"><span class="ni">▦</span><span>Overview</span></button>
+      <button class="nav" data-view="pipeline"><span class="ni">▥</span><span>Sales pipeline</span><small id="sidebar-total">12</small></button>
+      <button class="nav" data-view="leads"><span class="ni">☷</span><span>Lead inbox</span></button>
+      <button class="nav" data-view="automation"><span class="ni">✧</span><span>Automations</span><small class="beta">DEMO</small></button>
+    </nav>
+    <div class="nav-label nav-section-two">GENERAL</div>
+    <nav aria-label="General"><button class="nav" data-view="settings"><span class="ni">⚙</span><span>Workspace setup</span></button></nav>
+    <div class="sidebar-bottom">
+      <div class="sidebar-spotlight"><span class="spotlight-star">✦</span><strong>Your next customer is already looking.</strong><p>Turn interest into conversations with practical business automation.</p><a href="https://www.nextgentechdev.com" target="_blank" rel="noopener noreferrer">Explore NextGen ↗</a></div>
+      <div class="sidebar-user"><div class="user-pic">NG</div><div><strong>NextGen Tech Solutions</strong><small>Portfolio demo edition</small></div><span>···</span></div>
+    </div>
+  </aside>
+  <div class="workspace-main">
+    <header class="topbar">
+      <div class="breadcrumb"><span>Workspace</span><span class="crumb-sep">/</span><strong id="breadcrumb-label">Overview</strong></div>
+      <div class="topbar-actions"><span class="sandbox"><span class="sandbox-dot"></span> SANDBOX MODE</span><button class="btn primary top-add" type="button" id="header-new">+ New lead</button></div>
+    </header>
+    <main>
+      <section class="view active" id="view-overview">
+        <div class="hero">
+          <div><p class="eyebrow">✳ &nbsp; THE REVENUE WORKSPACE</p><h1>Less busywork.<br><span>More conversations that matter.</span></h1><p class="hero-description">Meet your new sales command center. Capture, qualify and move leads forward—all from one beautifully organized workspace.</p><div class="hero-actions"><button class="btn primary" id="hero-new" type="button">+ Capture a new lead</button><button class="btn secondary" data-view="pipeline" type="button">Explore pipeline <span>↗</span></button></div></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="hero-graphic"><span>✦</span><strong>LEADFLOW</strong><small>Connected by design</small></div><span class="spark s1">✧</span><span class="spark s2">✦</span></div>
+        </div>
+        <div class="demo-banner"><span class="info-dot">i</span><p><strong>This is an interactive portfolio sandbox.</strong> Contacts, performance figures and company names are fictional. Data you add is saved only in your browser. No real email, CRM account or external AI service is connected to the public demo.</p><span class="banner-label">SAMPLE DATA</span></div>
+        <div class="section-bar"><div><h2>Pipeline at a glance</h2><p>Explore what's moving through your demo workspace</p></div><span class="section-aside">ILLUSTRATIVE DATA · NOT SALES RESULTS</span></div>
+        <div class="metric-grid">
+          <article class="metric-card"><span class="metric-top">Total leads <span class="metric-symbol purple">☷</span></span><div class="metric-value" id="metric-leads">12</div><div class="metric-bottom"><span class="metric-tag neutral">All inquiries</span><span>Current demo records</span></div></article>
+          <article class="metric-card"><span class="metric-top">High-intent leads <span class="metric-symbol coral">✧</span></span><div class="metric-value" id="metric-hot">0</div><div class="metric-bottom"><span class="metric-tag green">Rules-based</span><span>Score ≥ 75</span></div></article>
+          <article class="metric-card"><span class="metric-top">Open proposals <span class="metric-symbol blue">▧</span></span><div class="metric-value" id="metric-proposals">0</div><div class="metric-bottom"><span class="metric-tag neutral">In progress</span><span>Awaiting review</span></div></article>
+          <article class="metric-card"><span class="metric-top">Won opportunities <span class="metric-symbol green-symbol">↗</span></span><div class="metric-value" id="metric-won">0</div><div class="metric-bottom"><span class="metric-tag green">Sample only</span><span>Not verified revenue</span></div></article>
+        </div>
+        <div class="dashboard-grid">
+          <article class="panel pipeline-chart"><div class="panel-heading"><div><h3>Sales funnel</h3><p>Stage distribution across this sandbox</p></div><button type="button" class="text-link" data-view="pipeline">View pipeline ↗</button></div><div class="funnel" id="funnel-rows"></div><div class="chart-note"><span class="legend-swatch"></span> Actual demo record counts <span class="note-divider">·</span> Never interpreted as conversion rates</div></article>
+          <article class="panel breakdown-panel"><div class="panel-heading"><div><h3>Lead quality</h3><p>Explainable intent scoring</p></div><span class="small-pill">RULES ENGINE</span></div><div class="donut-block"><div class="donut" id="quality-donut"><div class="donut-center"><strong id="donut-count">12</strong><span>total leads</span></div></div><div class="quality-legend"><div><span class="dot high"></span><span>High intent</span><strong id="quality-high">0</strong></div><div><span class="dot warm"></span><span>Warm</span><strong id="quality-warm">0</strong></div><div><span class="dot nurture"></span><span>Nurture</span><strong id="quality-nurture">0</strong></div></div></div><p class="fine-print">Scores are heuristic indicators, not AI predictions or probabilities of closing.</p></article>
+        </div>
+        <div class="bottom-grid"><article class="panel"><div class="panel-heading"><div><h3>Priority inbox</h3><p>Highest-scoring example opportunities</p></div><button class="text-link" data-view="leads" type="button">All leads ↗</button></div><div id="priority-list" class="priority-list"></div></article><article class="panel workflow-preview"><div class="panel-heading"><div><h3>Automation, with a human touch</h3><p>A workflow you can actually explore</p></div><span class="small-pill">PREVIEW</span></div><div class="mini-flow"><div class="flow-step"><span class="step-symbol one">◎</span><span><strong>Inquiry received</strong><small>Capture form or authorized webhook</small></span></div><span class="flow-connector"></span><div class="flow-step"><span class="step-symbol two">✧</span><span><strong>Qualify & score</strong><small>Transparent, auditable rules</small></span></div><span class="flow-connector"></span><div class="flow-step"><span class="step-symbol three">↗</span><span><strong>Follow-up draft</strong><small>Human reviews before sending</small></span></div></div><button type="button" class="workflow-button" data-view="automation">Try workflow studio <span>↗</span></button></article></div>
+        <footer class="footer">Designed & engineered by <strong>NextGen Tech Solutions</strong><span>·</span> LeadFlow v1.0 portfolio edition</footer>
+      </section>
+
+      <section class="view" id="view-pipeline">
+        <div class="page-header"><div><p class="eyebrow">SALES PROGRESSION</p><h1>Your pipeline, beautifully organized.</h1><p>Move leads through stages to explore a realistic CRM workflow. Changes remain in this browser.</p></div><button class="btn primary" data-action="new" type="button">+ Add opportunity</button></div>
+        <div class="pipeline-tip">✧ &nbsp; Tip: Select a card to see its qualification reasons, change its stage, or draft a follow-up. <strong>All records are fictional unless you add them.</strong></div>
+        <div class="kanban-scroll"><div class="kanban" id="kanban-board"></div></div>
+      </section>
+
+      <section class="view" id="view-leads">
+        <div class="page-header"><div><p class="eyebrow">CONTACT INTELLIGENCE</p><h1>Every lead has a story.</h1><p>Search, review and prioritize conversations without losing the context.</p></div><div class="header-tools"><button class="btn secondary" id="export-leads" type="button">↓ Export JSON</button><button class="btn primary" data-action="new" type="button">+ New lead</button></div></div>
+        <div class="panel inbox-panel"><div class="table-toolbar"><div><h3>All contacts <span id="table-count" class="count-badge">12</span></h3><p>Contact records in this sandbox</p></div><div class="filters"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search name, company, service…" aria-label="Search contacts"></label><select id="stage-filter" aria-label="Filter by stage"><option value="all">All stages</option><option value="new">New</option><option value="qualified">Qualified</option><option value="contacted">Contacted</option><option value="proposal">Proposal</option><option value="won">Won</option><option value="lost">Lost</option></select></div></div><div class="table-scroll"><table><thead><tr><th>CONTACT</th><th>SERVICE INTEREST</th><th>INTENT SCORE</th><th>PIPELINE</th><th>DETAILS</th></tr></thead><tbody id="lead-table"></tbody></table></div></div>
+      </section>
+
+      <section class="view" id="view-automation">
+        <div class="page-header"><div><p class="eyebrow">AUTOMATION WORKSHOP</p><h1>Make follow-up feel effortless.</h1><p>Simulate triage and generate a personalized draft. <strong>Nothing is sent automatically.</strong></p></div><span class="outline-pill">REVIEW-FIRST WORKFLOW</span></div>
+        <div class="automation-grid"><div class="panel automation-builder"><div class="panel-heading"><div><h3>Your lead intake workflow</h3><p>An honest, executable reference architecture</p></div><span class="small-pill">DEMO</span></div><div class="automation-step"><span class="automation-number">01</span><div><small>TRIGGER</small><h3>New lead submitted</h3><p>Capture data from a form or a signed, idempotent backend webhook.</p></div><span class="step-status">READY</span></div><div class="connector-line"></div><div class="automation-step"><span class="automation-number">02</span><div><small>QUALIFY</small><h3>Calculate intent score</h3><p>Evaluate stated budget, urgency, service match and contact completeness.</p></div><span class="step-status">READY</span></div><div class="connector-line"></div><div class="automation-step"><span class="automation-number">03</span><div><small>ROUTE</small><h3>Prioritize the opportunity</h3><p>High intent ≥ 75, Warm 50–74, Nurture below 50. Team assignment is not configured.</p></div><span class="step-status">READY</span></div><div class="connector-line"></div><div class="automation-step"><span class="automation-number">04</span><div><small>HUMAN REVIEW</small><h3>Generate a follow-up draft</h3><p>Review the suggested copy and edit before any manual outreach.</p></div><span class="step-status draft-status">DRAFT ONLY</span></div></div><div class="panel draft-panel"><div class="panel-heading"><div><h3>Follow-up studio</h3><p>Preview the message for any sample lead</p></div><span class="draft-icon">✦</span></div><label class="field-label" for="automation-lead">CHOOSE AN OPPORTUNITY</label><select id="automation-lead" class="full-select"></select><div id="automation-score" class="score-explain"></div><div class="draft-paper"><div class="mail-row"><span>TO</span><strong id="draft-to">—</strong></div><div class="mail-row"><span>SUBJECT</span><strong id="draft-subject">—</strong></div><div class="draft-body" id="draft-body"></div></div><div class="draft-actions"><button type="button" class="btn primary" id="copy-draft">Copy message</button><span>Prepared for human review · Not sent</span></div></div></div>
+      </section>
+
+      <section class="view" id="view-settings">
+        <div class="page-header"><div><p class="eyebrow">WORKSPACE CONFIGURATION</p><h1>Real workflows. Clear boundaries.</h1><p>See what's working in this demo and what a client deployment still needs.</p></div></div><div class="setting-grid"><article class="panel setting-card"><span class="setting-icon ready">◈</span><h3>Lead qualification</h3><p>Transparent scoring of budget, timeframe, interest and supplied email. No predictive claims or fabricated conversion probabilities.</p><span class="setting-state on">✓ Interactive browser & Python API</span></article><article class="panel setting-card"><span class="setting-icon ready">▦</span><h3>Lead pipeline</h3><p>Fictional browser records, stage changes and individual follow-up previews. Backend stores real authorized API records using SQLite.</p><span class="setting-state on">✓ Working in demo & backend</span></article><article class="panel setting-card"><span class="setting-icon pending">✧</span><h3>Optional model assistance</h3><p>Backend supports opt-in OpenAI-powered drafting with a private API key. Public demo uses templates only.</p><span class="setting-state off">○ No AI provider connected</span></article><article class="panel setting-card"><span class="setting-icon pending">↗</span><h3>HubSpot, GoHighLevel & email</h3><p>No live CRM sync, emails, messages, bookings or lead assignments. Each requires explicit credentials, permissions and testing.</p><span class="setting-state off">○ Client integration needed</span></article></div><div class="panel reset-box"><div><h3>Reset this sandbox</h3><p>Erase locally added contacts and restore the fictional example pipeline.</p></div><button type="button" class="btn danger" id="reset-demo">Reset demo data</button></div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<div id="modal-overlay" class="modal-overlay" hidden>
+ <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+  <div class="modal-header"><div><span class="eyebrow" id="modal-eyebrow">NEW INQUIRY</span><h2 id="modal-heading">Add a new lead</h2></div><button type="button" class="modal-close" id="modal-close" aria-label="Close dialog">×</button></div>
+  <div id="new-lead-content"><p class="modal-intro">Capture an opportunity and see exactly how its priority score is calculated. All values stay in this browser.</p><form id="new-lead-form" class="form-grid"><label>Full name <input name="name" id="f-name" maxlength="120" placeholder="e.g. Avery Mitchell" required></label><label>Work email <input name="email" id="f-email" type="email" maxlength="160" placeholder="avery@example.com" required></label><label>Company <input name="company" id="f-company" maxlength="150" placeholder="e.g. Meridian Group"></label><label>Service needed <select name="service" id="f-service"><option>AI automation</option><option>CRM integration</option><option>Website development</option><option>Custom software</option><option>Other</option></select></label><label>Estimated budget (USD) <input name="budget" id="f-budget" type="number" min="0" max="10000000" step="1" value="1500" required></label><label>Start timeline <select name="timeline" id="f-timeline"><option>Immediately</option><option>Within 30 days</option><option>1–3 months</option><option>Exploring</option></select></label><label class="form-wide">Additional notes <textarea name="notes" id="f-notes" maxlength="800" rows="3" placeholder="Business problem or requirements…"></textarea></label><div id="form-error" class="form-error form-wide" role="status"></div><div class="form-wide form-buttons"><button type="button" class="btn secondary" id="form-cancel">Cancel</button><button type="submit" class="btn primary">Add & qualify lead ↗</button></div></form></div>
+  <div id="lead-detail-content" hidden></div>
+ </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
