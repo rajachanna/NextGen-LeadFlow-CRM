@@ -102,3 +102,9 @@ The public site does not expose a backend bearer key, webhook key or AI provider
 An example client-specific engagement: **"I connect your website inquiries to a CRM, qualify leads transparently, flag high-priority requests and draft follow-ups for your sales team to approve."** Price depends on real tools, access, integration complexity and testing. The sample dashboard does not demonstrate a past client's results.
 
 © 2026 NextGen Tech Solutions — MIT License.
+
+---
+
+### Contact & Collaboration
+
+**Telegram:** [@Mukhtiarali_99](https://t.me/Mukhtiarali_99)
